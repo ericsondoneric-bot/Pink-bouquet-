@@ -80,29 +80,62 @@ body {
   z-index: 2;
 }
 
+
 /* STEMS */
 .stems {
   position: absolute;
-  top: 160px;
-  left: 170px;
+  top: 150px;
+  left: 0;
+  width: 350px;
+  height: 300px;
   z-index: 1;
 }
 
 .stems i {
   position: absolute;
   width: 7px;
-  height: 260px;
+  height: 280px;
   background: linear-gradient(90deg, #286c3d, #75b96d);
   border-radius: 10px;
-  transform-origin: top;
+  transform-origin: top center;
 }
 
-.stems i:nth-child(1) { transform: rotate(-35deg); }
-.stems i:nth-child(2) { transform: rotate(-22deg); }
-.stems i:nth-child(3) { transform: rotate(-8deg); }
-.stems i:nth-child(4) { transform: rotate(10deg); }
-.stems i:nth-child(5) { transform: rotate(24deg); }
-.stems i:nth-child(6) { transform: rotate(36deg); }
+/* Each stem starts beneath its flower */
+.stems i:nth-child(1) {
+  left: 165px;
+  top: 20px;
+  transform: rotate(10deg);
+}
+
+.stems i:nth-child(2) {
+  left: 85px;
+  top: 80px;
+  transform: rotate(20deg);
+}
+
+.stems i:nth-child(3) {
+  left: 245px;
+  top: 80px;
+  transform: rotate(-20deg);
+}
+
+.stems i:nth-child(4) {
+  left: 125px;
+  top: 140px;
+  transform: rotate(10deg);
+}
+
+.stems i:nth-child(5) {
+  left: 205px;
+  top: 140px;
+  transform: rotate(-10deg);
+}
+
+.stems i:nth-child(6) {
+  left: 220px;
+  top: 0px;
+  transform: rotate(-15deg);
+}
 
 /* LEAVES */
 .leaves i {
